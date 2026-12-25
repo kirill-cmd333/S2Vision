@@ -1,8 +1,6 @@
 # S2Vision
 
-Оверлей для Standoff 2. Без рута. ESP + плавный аимбот в тело.
-
-## Как это работает
+Оверлей для Standoff 2. Без рута. ESP + плавный аимбот в 
 - Экран читается через MediaProjection (VirtualDisplay + ImageReader)
 - Детект через OpenCV (HSV-маска по красному контуру врага)
 - Наведение через AccessibilityService (continuous stroke, палец не отпускается)
